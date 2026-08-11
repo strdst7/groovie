@@ -240,4 +240,8 @@ export const GOLDEN_LINKS = [
 
     { song: "a 112 bar rock arrangement", link:
         "untitled/JcAs5I75BOEcnF5PXPWob1IAu9Y-XeQRb60FAKK_HJlw-gsY9KGCTvIowJIIHVi8QRbhvILRH5Lky56pH1Cf1fBOTjaljSDMd0eFMxyR8IzF6BGgLcN1AGRD7k8880uQ-YsDB6MWhINBAXkmU4bqARCxTnmMHzBFEAa0J_V6ATkwKZGUt8gkB3vuSHhRDzz5Pk-T5LkXgIpkkkEbxLHMY8A" },
+
+    // A house arrangement that was shared with its title on it
+    { song: null, link:
+        "House_of_the_living_and_the_dead/JnSA5JJ6Rji8QRwsBpYlVyCPexaJeHkLxBHCwOlAggi9xKx8h8owDqsD6q2EdfPXYH7iSgAkw9djzx8Qj7JJVZUgQcEingL1PHw9k0qsqVupePgPlGCr0tEpDwIBHCnu5B4EOiGRqgeBBopqDzDUYwBeII4WA0oEEEflLRKw" },
 ];
