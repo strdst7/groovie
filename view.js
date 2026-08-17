@@ -699,7 +699,31 @@ export function render_timeline(seq_div, project, cur_pat, handlers)
         // as several playthroughs rather than as one long block
         cell.style.width = `${num_steps * STEP_PX - 2}px`;
 
-        cell.onclick = () => handlers.toggle(pat_idx, cell_idx);
+        cell.title = `Shift-click to edit pattern ${pat_idx + 1}`;
+
+        // Shift-click is also how a text selection is extended, and the browser
+        // decides that on the press, so preventing it in the click below would
+        // be too late
+        cell.onmousedown = (evt) =>
+        {
+            if (evt.shiftKey)
+                evt.preventDefault();
+        };
+
+        // Shift-click opens the lane's pattern for editing instead of placing
+        // it, which is what the label at the left of the lane does. The label
+        // is a small target at a fixed place, so a long lane means travelling
+        // back to it to edit the pattern you are looking at; holding shift
+        // makes the whole lane that target. It selects without toggling rather
+        // than as well as, since a click that both edited the arrangement and
+        // moved the editor elsewhere would be two undos away from undone.
+        cell.onclick = (evt) =>
+        {
+            if (evt.shiftKey)
+                handlers.select(pat_idx);
+            else
+                handlers.toggle(pat_idx, cell_idx);
+        };
 
         return cell;
     }

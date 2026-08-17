@@ -108,7 +108,7 @@ resetting every bar.
   it over once you have installed an add-on
 - Works on desktop, tablets and phones
 
-### Keyboard shortcuts
+### Shortcuts
 
 | | |
 |---|---|
@@ -116,6 +116,11 @@ resetting every bar.
 | `P` | Play or stop the pattern being edited |
 | `T` | Play or stop the timeline |
 | `←` `→` | Move to the previous or next pattern |
+| `Shift`-click a timeline lane | Open that lane's pattern for editing, without placing or removing anything |
+
+Shift-clicking a lane does what its numbered label at the left does, except that
+anywhere on the lane works. On a long song the label can be a long way from the part
+of the arrangement you are looking at, and shift saves the trip back to it.
 
 ## Running it locally
 
