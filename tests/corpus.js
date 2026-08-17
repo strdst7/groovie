@@ -2018,6 +2018,161 @@ export const CORPUS = [
         },
     ],
 },
+
+{
+    // A club track written to be regular. Every sound in it is a plain kit
+    // sound and every pattern sits on the four, which is what makes it worth
+    // having next to the arrangements above: those get their movement from
+    // what they are made of, and this one has to get all of it from where the
+    // parts turn over.
+    //
+    // Three things do that, and all three are the pattern lengths rather than
+    // the grids. The engine is four bars rather than one, so its last bar can
+    // push into the section that follows instead of resetting. The shaker
+    // layer is 24 steps, a bar and a half, which is the only length here that
+    // divides neither the bar nor the four bar section: its accents land on
+    // the downbeat one pass and the offbeat the next, and it takes three bars
+    // to come home. The closing topline is three bars over four bar sections
+    // for the same reason.
+    //
+    // The cowbell is the one row that isn't dry, and it is barely dry at all:
+    // a send of -1 dB is the wettest anything in the corpus is fed to the
+    // delay, so what is heard is mostly the dotted eighth repeats rather than
+    // the hit that caused them.
+    name: 'a 96 bar tech house arrangement',
+    tempo: 127,
+    swing: 56,              // subtle, just off the grid
+    humanize: 7,
+    delay_time: 19,         // dotted eighth
+    delay_feedback: 30,
+    song_bars: 96,
+    patterns: [
+        {   // the engine, four bars of it so the fourth can push into the next
+            samples: ['hat_open_03', 'kick_04'],
+            rows: [
+                //  bar 1              bar 2              bar 3              bar 4
+                '..x...x...x...x.' + '..x...x...x...x.' + '..x...x...x...x.' + '..x...x...x...xx',
+                'x...x...x...x...' + 'x...x...x...x...' + 'x...x...x...x...' + 'x...x...x...x..x',
+            ],
+            volumes: [-12,   0],
+            lane: 'x'.repeat(12) + '..' + 'x'.repeat(10),
+        },
+        {   // hats from bar 8, with a rimshot pickup into the repeat
+            samples: ['hat_closed_02', 'rimshot_02'],
+            rows: [
+                //  bar 1              bar 2
+                '.x.x.x.x.x.x.x.x' + '.x.x.x.x.x.xxx.x',
+                '......x.........' + '......x.....x...',
+            ],
+            pans:    [  4,  -6],
+            volumes: [-11, -12],
+            lane: '....' + 'x'.repeat(20) + '.'.repeat(8) + 'x'.repeat(16),
+        },
+        {   // the backbeat from bar 16, with a ghost tom on the turnaround
+            samples: ['clap_02', 'perc_03', 'tom_hi_03'],
+            rows: [
+                //  bar 1              bar 2
+                '....x.......x...' + '....x.......x..x',
+                '..........x.....' + '..........x.x...',
+                '...............x' + '.......x........',
+            ],
+            pans:    [  0,   7,  -5],
+            volumes: [ -3, -12, -14],
+            sends:   [-18, -30, -22],
+            lane: '........' + 'x'.repeat(16) + '.'.repeat(8) + 'x'.repeat(16),
+        },
+        {   // 24 steps, a bar and a half, so the shaker accents land on the
+            // downbeat one pass and the offbeat the next
+            samples: ['maracas_02', 'cowbell_03'],
+            rows: [
+                'x.x..x.x..x.x.x..x.x..x.',
+                '.....x.........x........',
+            ],
+            pans:    [ -8,   8],
+            volumes: [-14, -15],
+            sends:   [-30,  -1],
+            lane: '.'.repeat(16) + 'x'.repeat(16) + '.'.repeat(16) + 'x'.repeat(16),
+        },
+        {   // four bars, the ride steady through three of them and the toms
+            // only turning up on the bar a section ends
+            samples: ['ride_01', 'tom_mid_03', 'tom_low_03'],
+            rows: [
+                //  bar 1              bar 2              bar 3              bar 4
+                '....x.......x...' + '....x.......x...' + '....x.......x...' + '....x...x...x...',
+                '................' + '................' + '................' + '........x.x.x.x.',
+                '................' + '................' + '................' + '..x...x.........',
+            ],
+            pans:    [  6,   0,  -4],
+            volumes: [-13,  -9,  -8],
+            lane: '.'.repeat(8) + 'xxxx' + '....' + 'x'.repeat(8),
+        },
+        {   // the breakdown at 48, the only four bars with no kick under them
+            samples: ['crash_02', 'hat_open_02', 'perc_04', 'clap_long_01'],
+            rows: [
+                //  bar 1              bar 2              bar 3              bar 4
+                'x...............' + '................' + '................' + '................',
+                '..x...x...x...x.' + '..x...x...x...x.' + '..x...x...x...x.' + '..x...x...x...x.',
+                '..........x.....' + '................' + '..........x.....' + '......x...x.x...',
+                '....x.......x...' + '....x.......x...' + '....x.......x...' + '....x...x...x...',
+            ],
+            pans:    [  0,   5,  -7,   0],
+            volumes: [ -5, -12, -11,  -5],
+            sends:   [-12, -20, -16,  -8],
+            lane: '.'.repeat(12) + 'xx',
+        },
+        {   // the build, the snare tightening up over the returning kick
+            samples: ['hat_closed_05', 'snare_06', 'zap_01'],
+            rows: [
+                //  bar 1              bar 2              bar 3              bar 4
+                'x.x.x.x.x.x.x.x.' + 'x.x.x.x.x.x.x.x.' + 'xxxxxxxxxxxxxxxx' + 'xxxxxxxxxxxxxxxx',
+                '....x.......x...' + '....x...x...x...' + '..x.x.x.x.x.x.x.' + 'xxxxxxxxxxxxxxxx',
+                '................' + '................' + '................' + '..............x.',
+            ],
+            volumes: [-12,  -4, -10],
+            sends:   [-30, -14, -10],
+            lane: '.'.repeat(14) + 'xx',
+        },
+        {   // a second kick under the drop and under the last lift
+            samples: ['kick_09'],
+            rows: [
+                'x...x...x...x...',
+            ],
+            sends:   [-14],
+            lane: '.'.repeat(64) + 'x'.repeat(8) + '.'.repeat(16) + 'x'.repeat(8),
+        },
+        {   // the topline over the last sixteen bars, three bars long against
+            // the four bar sections underneath it
+            samples: ['claves_01', 'cowbell_02'],
+            rows: [
+                //  bar 1              bar 2              bar 3
+                '..x.......x.....' + '..x.......x.....' + '..x...x...x.x...',
+                '............x...' + '............x...' + '....x.......x...',
+            ],
+            pans:    [ -7,   6],
+            volumes: [-13, -14],
+            sends:   [-24, -30],
+            lane: '.'.repeat(27) + 'xxxxx',
+        },
+        {   // the hook, on a quarter bar pattern placed by the cell it lands
+            // on, so cell 64 is bar 16
+            samples: ['vocal_come_on_01'],
+            rows: [
+                'x...',
+            ],
+            volumes: [ -4],
+            lane: lane_at_cells([64, 224, 256, 352]),
+        },
+        {   // answering shouts on the bars a section turns over
+            samples: ['vocal_what_01'],
+            rows: [
+                '.x..',
+            ],
+            volumes: [ -6],
+            sends:   [-16],
+            lane: lane_at_cells([128, 192, 320]),
+        },
+    ],
+},
 ];
 
 // Turn one of the entries above into a project

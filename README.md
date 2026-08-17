@@ -75,6 +75,12 @@ you can play it, take it apart and remix it.
   afresh each time, with the kick held closer to the grid than the rest of the kit.
   Verses and choruses closed off by tom fills, and a one bar crash dropped on each
   section downbeat.
+- [A tech house arrangement](https://maximecb.github.io/groovie/#a_96_bar_tech_house_arrangement/JXMdNpX4hjSI90ocUoPfrlSZHxCignRycWkzW4Il4ukS-R8gJgRgkpswT01a4jjek-4qBGJfKJfIuIjVaUgEgASqRXpHu4p8op8n5CxUCDggjHmAH6qKVAHRLLYZbiVsefmSCIBTKQYCR6RQoKlVbdeBpnAZUCDhZW5KT8grlV3_6QAxQI0QKlU_5TSBFo_FKKelIeAejF5DES9FPLxA2oQJ6QNEYEFDHJLEEO7YBgQEgpoDESfdH2fcgMCIiWDsRR_n_IA) —
+  96 bars at 127 out of a plain kit, where everything sits on the four and the
+  movement comes from the pattern lengths instead: a four bar engine whose last
+  bar pushes into the next section, a shaker layer a bar and a half long that
+  lands on the downbeat one pass and the offbeat the next, and a cowbell fed to
+  the delay almost wet.
 
 ## Features
 
@@ -131,9 +137,10 @@ headers, so a reload always picks up your last edit.
 The repo ships a Claude Code skill in `.claude/skills/make-a-beat`. Run Claude Code
 from a clone and ask it for a beat ("make me a psytrance loop", "swing it harder",
 "make it longer") and it writes the song out, encodes it with `tools/make_song.js`
-and hands back a link you can open, play and remix like any other. The skill covers
-the sample library, the tempo and mixing ranges, and how the corpus songs are built
-into arrangements. Nothing is uploaded: the link is the song, same as always.
+and hands back a link you can open in your browser, play and remix like any other.
+The skill covers the sample library, the tempo and mixing ranges, and how the
+corpus songs are built into arrangements. Nothing is uploaded: the link is the
+song, same as always.
 
 ## Contributing
 

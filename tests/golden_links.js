@@ -244,4 +244,7 @@ export const GOLDEN_LINKS = [
     // A house arrangement that was shared with its title on it
     { song: null, link:
         "House_of_the_living_and_the_dead/JnSA5JJ6Rji8QRwsBpYlVyCPexaJeHkLxBHCwOlAggi9xKx8h8owDqsD6q2EdfPXYH7iSgAkw9djzx8Qj7JJVZUgQcEingL1PHw9k0qsqVupePgPlGCr0tEpDwIBHCnu5B4EOiGRqgeBBopqDzDUYwBeII4WA0oEEEflLRKw" },
+
+    { song: "a 96 bar tech house arrangement", link:
+        "untitled/JXMdNpX4hjSI90ocUoPfrlSZHxCignRycWkzW4Il4ukS-R8gJgRgkpswT01a4jjek-4qBGJfKJfIuIjVaUgEgASqRXpHu4p8op8n5CxUCDggjHmAH6qKVAHRLLYZbiVsefmSCIBTKQYCR6RQoKlVbdeBpnAZUCDhZW5KT8grlV3_6QAxQI0QKlU_5TSBFo_FKKelIeAejF5DES9FPLxA2oQJ6QNEYEFDHJLEEO7YBgQEgpoDESfdH2fcgMCIiWDsRR_n_IA" },
 ];
