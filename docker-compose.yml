@@ -1,0 +1,7 @@
+services:
+  groovie:
+    build: .
+    container_name: groovie
+    ports:
+      - "10182:80"
+    restart: unless-stopped
